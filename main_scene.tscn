@@ -10584,10 +10584,10 @@ radius = 0.7
 [node name="Level" type="Node" parent="."]
 
 [node name="Floor" type="CSGBox3D" parent="Level"]
-transform = Transform3D(0.0330355, 0, 0, 0, 1, 0, 0, 0, 0.0793181, 0, -0.5, 0)
+transform = Transform3D(0.0330355, 0, 0, 0, 1, 0, 0, 0, 0.0793181, 0, -0.5, 17.3465)
 material_override = ExtResource("2_v1mj4")
 use_collision = true
-size = Vector3(1000, 1, 1000)
+size = Vector3(1000, 1, 562.609)
 
 [node name="Wall" type="CSGBox3D" parent="Level"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 14)
@@ -10640,18 +10640,17 @@ size = Vector3(3, 1, 3)
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_l6sxk")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="WorldEnvironment"]
-transform = Transform3D(-0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, 0.75, -0.433013, 0, 4.67694, 0)
-visible = false
-light_energy = 0.7
-shadow_enabled = true
-shadow_opacity = 0.45
-sky_mode = 1
-
 [node name="DirectionalLight3D2" type="DirectionalLight3D" parent="WorldEnvironment"]
 transform = Transform3D(0.965926, -0.0771301, -0.247059, 0.0780351, 0.996932, -0.00614147, 0.246775, -0.0133471, 0.968981, 0, 4.67694, 0)
+visible = false
 light_energy = 0.03
 sky_mode = 1
+
+[node name="SpotLight3D" type="SpotLight3D" parent="WorldEnvironment"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 23.8795, 0)
+light_energy = 16.0
+spot_range = 31.8038
+spot_angle = 42.9565
 
 [node name="Player" type="CharacterBody3D" parent="."]
 collision_layer = 0
@@ -10725,18 +10724,18 @@ higher_stances = [NodePath("../crouch"), NodePath("../stealth"), NodePath("../up
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 
 [node name="Skeleton3D" parent="Player/MeshRoot/godot_chan_4/Godot_Chan" index="0"]
-bones/0/position = Vector3(-2.37114e-08, -0.303372, -8.29252)
+bones/0/position = Vector3(-3.92764e-12, -0.792515, -8.67369)
 bones/1/rotation = Quaternion(0.652857, 0.271621, 0.652857, -0.271621)
 bones/2/rotation = Quaternion(0.59418, -4.17457e-10, 1.97743e-08, 0.804332)
 bones/3/rotation = Quaternion(-0.117439, -6.02047e-10, 1.68026e-09, 0.99308)
-bones/4/rotation = Quaternion(-0.142105, -5.39191e-16, 7.81317e-16, 0.989852)
+bones/4/rotation = Quaternion(-0.133618, 6.86405e-10, -9.53299e-10, 0.991033)
 bones/5/rotation = Quaternion(0.0034532, 0.00659531, -0.689901, 0.723865)
 bones/5/scale = Vector3(1, 1, 1)
 bones/6/position = Vector3(0.000202688, 10.6318, -7.59092e-05)
-bones/6/rotation = Quaternion(-0.0800475, 0.171204, -0.568344, 0.800792)
+bones/6/rotation = Quaternion(-0.0782934, 0.172108, -0.575455, 0.795676)
 bones/6/scale = Vector3(1, 1, 1)
 bones/7/position = Vector3(-0.000310951, 19.8107, 9.49435e-05)
-bones/7/rotation = Quaternion(0.267863, -0.452053, -0.167795, 0.834111)
+bones/7/rotation = Quaternion(0.275711, -0.453502, -0.170352, 0.830241)
 bones/8/position = Vector3(6.13972e-05, 18.4529, -1.79678e-05)
 bones/8/rotation = Quaternion(0.121656, 0.740931, -0.0153585, 0.660292)
 bones/9/position = Vector3(-1.22998, 8.21134, 0.541574)
@@ -10780,9 +10779,9 @@ bones/23/scale = Vector3(1, 1, 1)
 bones/24/rotation = Quaternion(0.00345325, -0.00659526, 0.689901, 0.723865)
 bones/24/scale = Vector3(1, 1, 1)
 bones/25/position = Vector3(-0.000210236, 10.6318, -7.73641e-05)
-bones/25/rotation = Quaternion(-0.190967, 0.0961608, 0.562894, 0.798396)
+bones/25/rotation = Quaternion(-0.191476, 0.0944981, 0.569038, 0.794105)
 bones/26/position = Vector3(0.000305885, 19.8107, 9.93949e-05)
-bones/26/rotation = Quaternion(0.146331, 0.424415, 0.222841, 0.865333)
+bones/26/rotation = Quaternion(0.152172, 0.426005, 0.229102, 0.861903)
 bones/27/position = Vector3(-5.59034e-05, 18.4529, -2.43276e-05)
 bones/27/rotation = Quaternion(0.101894, -0.868841, 0.0345363, 0.48326)
 bones/27/scale = Vector3(1, 1, 1)
@@ -10820,17 +10819,17 @@ bones/41/scale = Vector3(1, 1, 1)
 bones/42/position = Vector3(-0.000197773, 2.81332, 0.000139418)
 bones/42/rotation = Quaternion(0.107196, -0.156159, -0.103579, 0.976419)
 bones/42/scale = Vector3(1, 1, 1)
-bones/43/rotation = Quaternion(0.18262, -6.25197e-10, 1.16387e-09, 0.983184)
+bones/43/rotation = Quaternion(0.166727, -1.16131e-09, 2.54349e-09, 0.986003)
 bones/44/position = Vector3(-3.10862e-15, 9.35612, 0.000138467)
 bones/44/rotation = Quaternion(-0.172072, -1.35244e-15, 0, 0.985084)
-bones/45/rotation = Quaternion(0.931747, 0.183434, -0.279734, -0.141242)
-bones/46/rotation = Quaternion(0.160024, 0.221762, -0.0134296, 0.961787)
-bones/47/rotation = Quaternion(-0.447935, 0.100646, 0.0789755, 0.884866)
+bones/45/rotation = Quaternion(0.933891, 0.178925, -0.282639, -0.126285)
+bones/46/rotation = Quaternion(0.180277, 0.225702, -0.0232494, 0.957088)
+bones/47/rotation = Quaternion(-0.452449, 0.0997929, 0.0792296, 0.882641)
 bones/47/scale = Vector3(1, 1, 1)
-bones/49/rotation = Quaternion(0.856795, -0.249014, 0.30731, -0.330839)
-bones/50/rotation = Quaternion(0.182578, -0.371447, 0.046664, 0.909129)
+bones/49/rotation = Quaternion(0.865067, -0.240981, 0.313648, -0.308566)
+bones/50/rotation = Quaternion(0.221083, -0.364892, 0.0678484, 0.901872)
 bones/50/scale = Vector3(1, 1, 1)
-bones/51/rotation = Quaternion(-0.66103, -0.000496363, -0.0430301, 0.749125)
+bones/51/rotation = Quaternion(-0.675429, -0.00566724, -0.0582855, 0.735096)
 bones/51/scale = Vector3(1, 1, 1)
 
 [node name="AnimationTree" type="AnimationTree" parent="Player/MeshRoot"]
@@ -10896,6 +10895,9 @@ target_position = Vector3(0, 0.46, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, 0)
 shape = SubResource("CylinderShape3D_vebkc")
 disabled = true
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 1.26318, 0.286644)
 
 [connection signal="changed_movement_direction" from="Player" to="Player/MovementController" method="_on_set_movement_direction"]
 [connection signal="changed_movement_state" from="Player" to="Player/MovementController" method="_on_set_movement_state"]
