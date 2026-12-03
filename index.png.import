@@ -2,16 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dj7i8clgipsfj"
-path="res://.godot/imported/index.jpg-9bc0ba26f9b9932e78a4587457807df6.ctex"
-metadata={
-"vram_texture": false
-}
+uid="uid://bq6suywivb0va"
+valid=false
 
 [deps]
 
-source_file="res://ajuca.online/index.jpg"
-dest_files=["res://.godot/imported/index.jpg-9bc0ba26f9b9932e78a4587457807df6.ctex"]
+source_file="res://ajuca.online/index.png"
 
 [params]
 
